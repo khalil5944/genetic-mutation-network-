@@ -1,0 +1,3 @@
+data_source,vocabulary_size,seed,queries,prefix_length,avg_matches_per_query,trie_list_ms_per_query,linear_scan_list_ms_per_query,sorted_bisect_list_ms_per_query,trie_count_only_ms_per_query
+synthetic,1000,1,200,3,8.1,0.00827,0.02993,0.00054,0.00025
+synthetic,10000,1,200,3,69.1,0.08121,0.35617,0.00089,0.00035

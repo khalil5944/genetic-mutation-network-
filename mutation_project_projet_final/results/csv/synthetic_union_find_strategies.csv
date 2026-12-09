@@ -1,0 +1,7 @@
+data_source,n_nodes,n_edges,seed,union_by,path_compression,total_weight,find_calls,union_calls,successful_unions,failed_unions,parent_steps,kruskal_mean_s,kruskal_median_s,kruskal_std_s,kruskal_min_s
+synthetic,100,508,1,none,False,1173,762,381,99,282,9447,0.001299,0.001299,6e-06,0.001295
+synthetic,100,508,1,none,True,1173,762,381,99,282,1039,0.000593,0.000593,2e-06,0.000591
+synthetic,100,508,1,rank,False,1173,762,381,99,282,1061,0.000531,0.000531,4e-06,0.000528
+synthetic,100,508,1,size,False,1173,762,381,99,282,1048,0.000539,0.000539,2e-06,0.000537
+synthetic,100,508,1,rank,True,1173,762,381,99,282,697,0.0009,0.0009,0.000503,0.000544
+synthetic,100,508,1,size,True,1173,762,381,99,282,695,0.000596,0.000596,1.3e-05,0.000587

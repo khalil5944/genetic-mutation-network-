@@ -1,0 +1,12 @@
+Sample_A,Sample_B,Weight
+B23_25xDilution,B23_5xDilution,2
+BN1_rep1,BN1_rep2,4
+B23_25xDilution,BN3,10
+B23_25xDilution,BN1_rep2,11
+B23_25xDilution,BN7,15
+B23_25xDilution,BN4,16
+BN1_rep1,BN6,18
+BN3,BN8,21
+BN3,BN9,22
+BN1_rep1,BN5,24
+B23,BN1_rep1,39

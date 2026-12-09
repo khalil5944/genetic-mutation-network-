@@ -1,0 +1,5 @@
+data_source,universe_size,profile_size,n_profiles,n_pairs,seed,set_convert_median_s,set_symdiff_median_s,set_symdiff_std_s,set_same_distances_as_set,hashset_convert_median_s,hashset_symdiff_median_s,hashset_symdiff_std_s,hashset_same_distances_as_set,bitset_convert_median_s,bitset_symdiff_median_s,bitset_symdiff_std_s,bitset_same_distances_as_set
+synthetic,200,10,40,780,1,1.7e-05,0.001322,0.00036,True,0.000235,0.019056,1.6e-05,True,0.000141,0.000629,8.6e-05,True
+synthetic,200,50,40,780,1,2.5e-05,0.002864,0.000358,True,0.003311,0.076303,0.002445,True,0.000446,0.000567,6e-06,True
+synthetic,2000,50,40,780,1,2.5e-05,0.002568,6e-06,True,0.001818,0.092838,0.000895,True,0.000725,0.000626,3.1e-05,True
+synthetic,2000,200,40,780,1,0.000128,0.009583,0.000181,True,0.007895,0.334941,0.00039,True,0.00222,0.000646,6e-06,True

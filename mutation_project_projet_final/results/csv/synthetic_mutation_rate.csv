@@ -1,0 +1,7 @@
+data_source,n_sequences,seed,mutation_rate,threshold,n_edges,density,n_components,same_weight_as_networkx,our_kruskal_mean_s,our_kruskal_median_s,our_kruskal_std_s,our_kruskal_min_s,nx_kruskal_edges_mean_s,nx_kruskal_edges_median_s,nx_kruskal_edges_std_s,nx_kruskal_edges_min_s
+synthetic,120,1,0.02,14,1418,0.1986,5,True,0.002196,0.002196,7.3e-05,0.002144,0.001574,0.001574,1.7e-05,0.001562
+synthetic,120,1,0.05,14,1442,0.202,5,True,0.002632,0.002632,6.3e-05,0.002588,0.002058,0.002058,0.000288,0.001855
+synthetic,120,1,0.1,14,1412,0.1978,5,True,0.001974,0.001974,4.1e-05,0.001945,0.00159,0.00159,9e-06,0.001584
+synthetic,120,1,0.2,14,1312,0.1838,5,True,0.001759,0.001759,2.2e-05,0.001743,0.001642,0.001642,8.7e-05,0.001581
+synthetic,120,1,0.3,14,620,0.0868,11,True,0.000866,0.000866,1e-05,0.000859,0.000779,0.000779,3.3e-05,0.000755
+synthetic,120,1,0.5,14,4,0.0006,116,True,6.2e-05,6.2e-05,2e-06,6.1e-05,3.4e-05,3.4e-05,1e-06,3.3e-05

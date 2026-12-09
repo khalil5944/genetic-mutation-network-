@@ -1,0 +1,2 @@
+data_source,n_samples,n_edges,distances_mean_s,distances_median_s,distances_std_s,distances_min_s,our_kruskal_mean_s,our_kruskal_median_s,our_kruskal_std_s,our_kruskal_min_s,nx_kruskal_edges_mean_s,nx_kruskal_edges_median_s,nx_kruskal_edges_std_s,nx_kruskal_edges_min_s
+real,12,66,7.7e-05,7.7e-05,6e-06,7.3e-05,8.8e-05,8.8e-05,1e-06,8.7e-05,8.3e-05,8.3e-05,3e-06,8.1e-05

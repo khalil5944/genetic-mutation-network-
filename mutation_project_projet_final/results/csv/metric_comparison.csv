@@ -1,0 +1,4 @@
+metric,mst_edges,mst_total_weight,common_edges_with_reference,reference,max_degree_in_mst,max_degree_sample
+symmetric_difference,11,182.0,11,symmetric_difference,5,B23_25xDilution
+jaccard,11,7.794331,5,symmetric_difference,5,BN1_rep1
+dice,11,6.228496,5,symmetric_difference,5,BN1_rep1

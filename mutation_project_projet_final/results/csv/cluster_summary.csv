@@ -1,0 +1,2 @@
+cluster_id,n_samples,samples,mutations_per_sample,shared_mutations,n_shared_mutations,avg_pairwise_distance,max_pairwise_distance,medoid
+C1,12,B23;B23_25xDilution;B23_5xDilution;BN1_rep1;BN1_rep2;BN3;BN4;BN5;BN6;BN7;BN8;BN9,B23:42;B23_25xDilution:2;B23_5xDilution:2;BN1_rep1:13;BN1_rep2:11;BN3:10;BN4:16;BN5:25;BN6:23;BN7:15;BN8:23;BN9:24,A742G,1,25.696969696969695,56,B23_5xDilution
